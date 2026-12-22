@@ -12,7 +12,7 @@ La particularité de cette application est qu'elle fonctionne localement dans un
 
 ***
 
-Visitez le [WIKI]([https://github.com/tonyo-BZH/EXIFiles/wiki](https://github.com/tonyo-BZH/Lunaison/wiki)) pour plus de détails.
+Visitez le [WIKI]([https://github.com/tonyo-BZH/Lunaison/wiki]) pour plus de détails.
 
 ***
 
