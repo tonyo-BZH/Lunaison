@@ -8,11 +8,11 @@
 La particularité de cette application est qu'elle fonctionne localement dans un navigateur sans installation ni compte.
 
 
-<img src="[https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/petit_logo.jpeg]" alt="icone" width="100">  
+<img src="https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/petit_logo.jpeg" alt="icone" width="100">  
 
 ***
 
-Visitez le [WIKI]([https://github.com/tonyo-BZH/Lunaison/wiki]) pour plus de détails.
+Visitez le [WIKI](https://github.com/tonyo-BZH/Lunaison/wiki) pour plus de détails.
 
 ***
 
@@ -37,5 +37,5 @@ Visitez le [WIKI](https://github.com/tonyo-BZH/Lunaison/wiki) pour plus de déta
 ***
 
 
-<img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/bandeau_slogan-noir.jpg](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/logo_bandeau.png)" alt="Bandeau" width="800">  
+<img src="https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/logo_bandeau.png" alt="Bandeau" width="800">  
 
