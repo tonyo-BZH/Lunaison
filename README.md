@@ -1,6 +1,6 @@
 # Lunaison
 
-<img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/titre-noir.jpg](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/logo_bandeau.png)" alt="logo" width="400">  
+<img src="[https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/logo_bandeau.png]" alt="logo" width="400">  
 
 
 **Lunaison** est une application web permettant de comprendre par un animation simplifiée les cycles et phases lunaires..
@@ -8,7 +8,7 @@
 La particularité de cette application est qu'elle fonctionne localement dans un navigateur sans installation ni compte.
 
 
-<img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/icone.png](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/petit_logo.jpeg)" alt="icone" width="100">  
+<img src="[https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/petit_logo.jpeg]" alt="icone" width="100">  
 
 ***
 
